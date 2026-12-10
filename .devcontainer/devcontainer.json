@@ -1,0 +1,9 @@
+{
+	"name": "ED02_DAM-DAW_26-27",
+	"image": "mcr.microsoft.com/devcontainers/java:25",
+	"customizations": {
+		"vscode": {
+			"extensions": ["vscjava.vscode-java-pack"]
+		}
+	}
+}
